@@ -86,6 +86,6 @@ Links productivity with compensation<br>
 -Supports fair compensation analysis<br>
 -Enhances organizational productivity<br>
 
-### 5. Screenshots / Demos<br<
+### 5. Screenshots / Demos
 Show what the dashboard looks like.- ![Alt text](https://github.com/username/repo/assets/image.png)<br>
-Example: ![Dashboard Preview]()
+Example:![Dashboard Preview](https://github.com/shikha-program/HR-Analytics-Workforce-Performance/blob/main/HR%20dashboard.png)
